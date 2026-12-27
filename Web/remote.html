@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#103934">
+  <meta name="spielport" content="__WS_PORT__">
+  <title>Quizmas · Fernbedienung</title>
+  <link rel="stylesheet" href="/remote.css">
+  <script defer src="/themes.js"></script>
+  <script defer src="/remote.js"></script>
+</head>
+<body>
+  <header>
+    <div><strong>Quizmas</strong><span id="connection" role="status">Verbinde …</span></div>
+    <button id="more" aria-label="Mehr" aria-haspopup="dialog" hidden><svg viewBox="0 0 24 24"><path d="M5 12h.1M12 12h.1M19 12h.1"/></svg></button>
+  </header>
+  <main>
+    <div id="progress">Fernbedienung</div>
+    <section id="dial">
+      <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96"/><circle id="ring" pathLength="100" cx="100" cy="100" r="96"/></svg>
+      <div id="value">Q</div><div id="unit"></div>
+    </section>
+    <p id="summary" aria-live="polite">Mit dem Mac verbinden …</p>
+  </main>
+  <footer>
+    <button id="primary" hidden><span></span><svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+    <div id="actions">
+      <button id="pause" hidden><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg><span>Pause</span></button>
+      <button id="repeat" hidden><svg viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8.5 8.5 0 1 1 1 7"/></svg>Wiederholen</button>
+    </div>
+  </footer>
+  <dialog aria-labelledby="title">
+    <h2 id="title"></h2><p id="detail"></p>
+    <button id="confirm"></button><button id="cancel">Abbrechen</button>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,248 @@
+[
+  {
+    "id": "01",
+    "thema": "Im Rennen",
+    "format": "auswahl",
+    "frage": "Du überholst beim Zieleinlauf die Person auf Platz zwei. Welchen Platz belegst du jetzt?",
+    "optionen": [
+      "Platz eins",
+      "Platz zwei",
+      "Platz drei",
+      "Platz vier"
+    ],
+    "loesung": "Platz zwei"
+  },
+  {
+    "id": "02",
+    "thema": "Wortspiel",
+    "format": "auswahl",
+    "frage": "Welches Wort ergibt rückwärts gelesen ein deutsches Verb im Infinitiv?",
+    "optionen": [
+      "STUHL",
+      "KAMIN",
+      "NEBEL",
+      "KERZE"
+    ],
+    "loesung": "NEBEL"
+  },
+  {
+    "id": "03",
+    "thema": "Signale",
+    "format": "flagge",
+    "frage": "Diese erfundene Flagge wird um 90 Grad im Uhrzeigersinn gedreht. Wohin zeigt dann die Spitze des gelben Dreiecks?",
+    "bild": "bilder/03.svg",
+    "optionen": [
+      "Nach unten",
+      "Nach oben",
+      "Nach links",
+      "Nach rechts"
+    ],
+    "loesung": "Nach unten"
+  },
+  {
+    "id": "04",
+    "thema": "Kalender",
+    "format": "wahr_falsch",
+    "frage": "In einem Monat mit genau 28 Tagen kommt jeder Wochentag viermal vor.",
+    "optionen": [
+      "Wahr",
+      "Falsch"
+    ],
+    "loesung": "Wahr"
+  },
+  {
+    "id": "05",
+    "thema": "Reisezeit",
+    "format": "reihenfolge",
+    "frage": "Ordnet diese Zeitspannen von der kürzesten zur längsten.",
+    "optionen": [
+      "90 Minuten",
+      "2 Stunden",
+      "4.800 Sekunden",
+      "1¾ Stunden"
+    ],
+    "loesung": [
+      "4.800 Sekunden",
+      "90 Minuten",
+      "1¾ Stunden",
+      "2 Stunden"
+    ]
+  },
+  {
+    "id": "06",
+    "thema": "Am Tisch",
+    "format": "auswahl",
+    "frage": "Vier Gäste stoßen einmal mit jedem anderen Gast an. Wie oft klirren dabei zwei Gläser aneinander?",
+    "optionen": [
+      "4-mal",
+      "8-mal",
+      "12-mal",
+      "6-mal"
+    ],
+    "loesung": "6-mal"
+  },
+  {
+    "id": "07",
+    "thema": "Geheimschrift",
+    "format": "auswahl",
+    "frage": "Jeder Buchstabe rückt im Alphabet um eine Stelle vor. Aus EIS wird FJT. Was wird aus MOND?",
+    "optionen": [
+      "LPMC",
+      "NQOE",
+      "NPOE",
+      "NPNF"
+    ],
+    "loesung": "NPOE"
+  },
+  {
+    "id": "08",
+    "thema": "Kopfkino",
+    "format": "auswahl",
+    "frage": "Ein Seil wird mit drei einzelnen Schnitten zerteilt. Es liegt gerade und wird nie gefaltet. Wie viele Stücke entstehen?",
+    "optionen": [
+      "Drei",
+      "Vier",
+      "Sechs",
+      "Acht"
+    ],
+    "loesung": "Vier"
+  },
+  {
+    "id": "09",
+    "thema": "In der Küche",
+    "format": "auswahl",
+    "frage": "Ein Rezept für sechs Personen braucht 450 g Mehl. Wie viel braucht man bei gleicher Portionsgröße für zehn Personen?",
+    "optionen": [
+      "600 g",
+      "675 g",
+      "700 g",
+      "750 g"
+    ],
+    "loesung": "750 g"
+  },
+  {
+    "id": "10",
+    "thema": "Familiensache",
+    "format": "wahr_falsch",
+    "frage": "Zwei Väter und zwei Söhne können zusammen nur drei Personen sein.",
+    "optionen": [
+      "Wahr",
+      "Falsch"
+    ],
+    "loesung": "Wahr"
+  },
+  {
+    "id": "11",
+    "thema": "Auf dem Markt",
+    "format": "auswahl",
+    "frage": "Drei Äpfel wiegen so viel wie zwei Birnen. Wie viele gleich schwere Äpfel wiegen so viel wie acht dieser Birnen?",
+    "optionen": [
+      "6",
+      "10",
+      "12",
+      "16"
+    ],
+    "loesung": "12"
+  },
+  {
+    "id": "12",
+    "thema": "Augenmaß",
+    "format": "bild",
+    "frage": "Wie viele Quadrate mit waagerechter Oberkante stecken insgesamt in der Zeichnung?",
+    "bild": "bilder/12.svg",
+    "optionen": [
+      "4",
+      "5",
+      "8",
+      "9"
+    ],
+    "loesung": "5"
+  },
+  {
+    "id": "13",
+    "thema": "Wörterbuch",
+    "format": "reihenfolge",
+    "frage": "In welcher Reihenfolge stehen diese Wörter im Wörterbuch? Beginnt mit dem ersten.",
+    "optionen": [
+      "Schneemann",
+      "Schneeball",
+      "Schnee",
+      "Schneeflocke"
+    ],
+    "loesung": [
+      "Schnee",
+      "Schneeball",
+      "Schneeflocke",
+      "Schneemann"
+    ]
+  },
+  {
+    "id": "14",
+    "thema": "Bahnhof",
+    "format": "auswahl",
+    "frage": "Ein Zug fährt um 23:48 Uhr ab und ist 97 Minuten unterwegs. Wann kommt er ohne Zeitumstellung an?",
+    "optionen": [
+      "01:25 Uhr",
+      "01:15 Uhr",
+      "01:35 Uhr",
+      "00:45 Uhr"
+    ],
+    "loesung": "01:25 Uhr"
+  },
+  {
+    "id": "15",
+    "thema": "Rabatt",
+    "format": "wahr_falsch",
+    "frage": "Ein Preis wird erst um 20 Prozent gesenkt und danach um 20 Prozent erhöht. Er ist jetzt wieder genauso hoch wie vorher.",
+    "optionen": [
+      "Wahr",
+      "Falsch"
+    ],
+    "loesung": "Falsch"
+  },
+  {
+    "id": "16",
+    "thema": "Lichterkette",
+    "format": "auswahl",
+    "frage": "Rot, Gold, Blau, Grün, dann wieder von vorn. Die erste Lampe ist rot. Welche Farbe hat die 35. Lampe?",
+    "optionen": [
+      "Rot",
+      "Grün",
+      "Gold",
+      "Blau"
+    ],
+    "loesung": "Blau"
+  },
+  {
+    "id": "17",
+    "thema": "Papier",
+    "format": "schaetzung",
+    "frage": "Ein Blatt ist 0,1 mm dick. Wie hoch wäre ein Stapel nach 15 Verdopplungen der Blattzahl, ausgehend von einem Blatt?",
+    "einheit": "mm",
+    "loesung": 3276.8
+  },
+  {
+    "id": "18",
+    "thema": "Festsaal",
+    "format": "schaetzung",
+    "frage": "Bei einer Feier begrüßen sich 37 Gäste. Jedes Paar gibt sich genau einmal die Hand. Wie viele Handschläge sind das?",
+    "einheit": "Handschläge",
+    "loesung": 666
+  },
+  {
+    "id": "19",
+    "thema": "Bücherregal",
+    "format": "schaetzung",
+    "frage": "Ein Buch hat die Seitenzahlen 1 bis 350. Wie viele einzelne Ziffern werden zum Drucken aller Seitenzahlen benötigt?",
+    "einheit": "Ziffern",
+    "loesung": 942
+  },
+  {
+    "id": "20",
+    "thema": "Mitternacht",
+    "format": "schaetzung",
+    "frage": "Eine Uhr tickt genau einmal pro Sekunde. Wie viele Ticks zählt sie in zwei Tagen, drei Stunden und fünf Minuten?",
+    "einheit": "Ticks",
+    "loesung": 183900
+  }
+]

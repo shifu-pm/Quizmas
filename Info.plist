@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>CFBundleIdentifier</key><string>io.github.shifu-pm.Quizmas</string>
+  <key>CFBundleName</key><string>Quizmas</string>
+  <key>CFBundleDisplayName</key><string>Quizmas</string>
+  <key>CFBundleExecutable</key><string>Quizmas</string>
+  <key>CFBundleIconFile</key><string>Quizmas.icns</string>
+  <key>CFBundleShortVersionString</key><string>1.8.0</string>
+  <key>CFBundleVersion</key><string>15</string>
+  <key>UTExportedTypeDeclarations</key><array><dict>
+    <key>UTTypeIdentifier</key><string>local.quizmas.quiz</string>
+    <key>UTTypeDescription</key><string>Quizmas-Fragesatz</string>
+    <key>UTTypeConformsTo</key><array><string>public.zip-archive</string><string>public.data</string></array>
+    <key>UTTypeTagSpecification</key><dict><key>public.filename-extension</key><array><string>quizmas</string></array></dict>
+  </dict></array>
+  <key>CFBundleDocumentTypes</key><array><dict>
+    <key>CFBundleTypeName</key><string>Quizmas-Fragesatz</string>
+    <key>CFBundleTypeRole</key><string>Viewer</string>
+    <key>LSHandlerRank</key><string>Owner</string>
+    <key>LSItemContentTypes</key><array><string>local.quizmas.quiz</string></array>
+  </dict></array>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleDevelopmentRegion</key><string>de</string>
+  <key>LSMinimumSystemVersion</key><string>13.5</string>
+  <key>LSApplicationCategoryType</key><string>public.app-category.trivia-games</string>
+  <key>NSPrincipalClass</key><string>NSApplication</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSLocalNetworkUsageDescription</key><string>Quizmas verbindet die Teamgeräte im selben WLAN mit dieser Spielleitung.</string>
+  <key>NSAppTransportSecurity</key><dict><key>NSAllowsLocalNetworking</key><true/></dict>
+</dict></plist>

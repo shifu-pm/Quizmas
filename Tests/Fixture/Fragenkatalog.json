@@ -1,0 +1,127 @@
+[
+  {
+    "id": "T1",
+    "thema": "Test",
+    "frage": "Test 1",
+    "format": "auswahl",
+    "optionen": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "loesung": "B"
+  },
+  {
+    "id": "T2",
+    "thema": "Test",
+    "frage": "Test 2",
+    "format": "auswahl",
+    "optionen": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "loesung": "B"
+  },
+  {
+    "id": "T3",
+    "thema": "Test",
+    "frage": "Test 3",
+    "format": "auswahl",
+    "optionen": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "loesung": "B"
+  },
+  {
+    "id": "T4",
+    "thema": "Test",
+    "frage": "Test 4",
+    "format": "auswahl",
+    "optionen": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "loesung": "B"
+  },
+  {
+    "id": "T5",
+    "thema": "Test",
+    "frage": "Test 5",
+    "format": "reihenfolge",
+    "optionen": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "loesung": [
+      "C",
+      "A",
+      "D",
+      "B"
+    ]
+  },
+  {
+    "id": "T6",
+    "thema": "Test",
+    "frage": "Test 6",
+    "format": "auswahl",
+    "optionen": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "loesung": "B"
+  },
+  {
+    "id": "T7",
+    "thema": "Test",
+    "frage": "Test 7",
+    "format": "auswahl",
+    "optionen": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "loesung": "B"
+  },
+  {
+    "id": "T8",
+    "thema": "Test",
+    "frage": "Test 8",
+    "format": "auswahl",
+    "optionen": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "loesung": "B"
+  },
+  {
+    "id": "T9",
+    "thema": "Test",
+    "frage": "Test 9",
+    "format": "schaetzung",
+    "einheit": "u",
+    "loesung": 720
+  },
+  {
+    "id": "T10",
+    "thema": "Test",
+    "frage": "Test 10",
+    "format": "schaetzung",
+    "einheit": "u",
+    "loesung": 40075
+  }
+]
