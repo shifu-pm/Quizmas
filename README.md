@@ -1,12 +1,10 @@
-# Quizmas
+![Quizmas for Mac with a team’s phone keypad and three winter portraits](Documentation/Screenshots/cover.jpg)
 
-[Deutsch](README.de.md) · [Quick start](Documentation/Getting-Started.md) · [Quiz format](Documentation/Creating-Quizzes.md) · [Contribute](CONTRIBUTING.md)
+**[Download Quizmas 1.8.0 for Mac](https://github.com/shifu-pm/Quizmas/releases/download/v1.8.0/Quizmas.dmg)** · [12-second preview (MP4)](Documentation/Screenshots/Quizmas-Preview.mp4) · [Quick start](Documentation/Getting-Started.md) · [Deutsch](README.de.md)
 
-**One shared screen, up to four teams, no player accounts.** Host a quiz on your Mac and let each team answer from a phone. The question stays on the big screen. Everyone looks up for the reveal, not down at a second copy of the question.
+**One shared screen, one phone per team.** Quizmas turns your Mac into a quiz host for up to four teams. Read the question together on the big screen, discuss it, then tap a number on your phone. Everyone looks up for the reveal.
 
-[Download Quizmas 1.8.0 for Mac](https://github.com/shifu-pm/Quizmas/releases/download/v1.8.0/Quizmas.dmg) · [Release notes and checksum](https://github.com/shifu-pm/Quizmas/releases/tag/v1.8.0)
-
-![Quizmas Christmas home screen with the included demo](Documentation/Screenshots/christmas.png)
+The interface and the included 20-question puzzle round are in German. Play on your local Wi-Fi without player accounts or a phone app.
 
 ## Play together
 
@@ -15,15 +13,28 @@
 - **TV or projector:** Open a separate presentation window with ⌘B. An extended display works best.
 - **Optional remote:** Pair a different phone from the Quizmas menu. It controls the round without using a team seat or showing the answers.
 
-<table>
-<tr><td width="78%"><img alt="New Year's Eve home screen" src="Documentation/Screenshots/midnight.png"></td><td><img alt="Paired remote during the countdown" src="Documentation/Screenshots/remote.png"></td></tr>
-</table>
+<p align="center">
+  <img width="78%" src="Documentation/Screenshots/stage.gif" alt="Three fictional teams take the podium, from bronze to gold, in a sped-up demo">
+  <img width="20%" src="Documentation/Screenshots/remote.png" alt="Optional host remote during a countdown">
+</p>
+
+<details>
+<summary>Compare the Christmas and New Year’s Eve home screens</summary>
+
+<p align="center">
+  <img width="49%" src="Documentation/Screenshots/christmas.png" alt="Christmas: quiz selection above a snowy village">
+  <img width="49%" src="Documentation/Screenshots/midnight.png" alt="New Year’s Eve: the same quiz above a mountain lake">
+</p>
+
+Switch scenes from the **Szenerie** menu on the Mac. The current round stays in place.
+
+</details>
 
 ## Install on a Mac
 
-Download **Quizmas.dmg** from the release, open it and drag Quizmas to Applications. The disk image is Developer ID signed and Apple notarized. Download SHA256SUMS beside it to verify the file with `shasum -a 256 -c SHA256SUMS` in the download folder.
+Open **Quizmas.dmg** and drag Quizmas to Applications. The disk image is Developer ID signed and notarized by Apple. It supports macOS 13.5 or later on Apple Silicon and Intel.
 
-The interface and included 20-question puzzle round are in German. The host targets macOS 13.5 or later and includes both Apple Silicon and Intel binaries.
+To verify the download, save [SHA256SUMS from the release](https://github.com/shifu-pm/Quizmas/releases/tag/v1.8.0) next to the disk image and run `shasum -a 256 -c SHA256SUMS` in that folder.
 
 ## Build from source
 

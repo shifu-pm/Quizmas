@@ -8,7 +8,7 @@ const issues=new Map();
 function reject(k){issues.set(k,(issues.get(k)||0)+1)}
 const allowed=/^(?:\.github\/|Assets\/|Documentation\/|Engine\/|Quizzes\/Demo\/|Scripts\/|Sources\/|Tests\/|Web\/|(?:README(?:\.de)?|THIRD_PARTY_NOTICES|SECURITY|CHANGELOG|CONTRIBUTING)\.md$|LICENSE$|Info\.plist$|\.gitignore$|package\.json$)/;
 const demo=/^Quizzes\/Demo\/(?:Fragenkatalog\.json|Quizinfo\.json|bilder\/(?:03|12)\.svg)$/;
-const binary=/^(?:Web\/art\/(?:(?:gala-)?(?:[0-9]|1[0-5])\.jpg|(?:nacht|silvester(?:-hoch)?)\.jpg|(?:sans|serif|script)\.woff2)|Documentation\/Screenshots\/(?:christmas|midnight|remote)\.png)$/;
+const binary=/^(?:Web\/art\/(?:(?:gala-)?(?:[0-9]|1[0-5])\.jpg|(?:nacht|silvester(?:-hoch)?)\.jpg|(?:sans|serif|script)\.woff2)|Documentation\/Screenshots\/(?:(?:christmas|midnight|remote)\.png|cover\.jpg|stage\.gif|Quizmas-Preview\.mp4))$/;
 const indexed=new Set(paths);
 if(!['LICENSE','Scripts/build.sh','Quizzes/Demo/Fragenkatalog.json','README.md','README.de.md'].every(p=>indexed.has(p)))reject('required');
 if(git('ls-files','-s').toString().split('\n').some(l=>l&&!/^100(?:644|755) /.test(l)))reject('non-regular');
